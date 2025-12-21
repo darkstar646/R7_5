@@ -19,7 +19,7 @@ public class Ball {
     		frame.setColor(0, 0, 255);
     	}
 		
-		frame.fillOval(x,y,r,c);
+		frame.fillOval(x-r,y-r,2*r,2*r);
 	}
 	
 	public void move() {
